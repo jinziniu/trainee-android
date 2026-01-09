@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182626978992",
+    "project_id": "intergration-ffdcd",
+    "storage_bucket": "intergration-ffdcd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182626978992:android:aa097db6e0845e3be6ff75",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt9yC_ESCvMiYJidCTrxWiiHTuHtEJs_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
